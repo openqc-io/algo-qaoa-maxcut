@@ -5,11 +5,15 @@
   "author": "iniestarchen",
   "license": "Apache-2.0",
   "description": "Quantum Approximate Optimization Algorithm (p=1) for MaxCut on a graph.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
   "industries": [
-    "optimization"
+    "foundational"
   ],
   "techniques": [
-    "vqa"
+    "qaoa"
   ],
   "difficulty": "intermediate",
   "computation_model": "gate",
@@ -21,9 +25,10 @@
     "optimization",
     "variational"
   ],
-  "access": "open",
-  "source": "official",
   "metadata": {
     "year_introduced": 2014
-  }
+  },
+  "circuit_qasm_path": "circuit.qasm",
+  "template_path": "template.py",
+  "status": "available"
 }
